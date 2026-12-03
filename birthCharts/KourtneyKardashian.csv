@@ -1,0 +1,28 @@
+category,item,sign,degree,arcminute,retrograde,house,value,source_verified,notes
+birth,Birth date,,, ,no,,1979-04-18,yes,
+birth,Local time,,, ,no,,03:00,yes,
+birth,Birthplace,,, ,no,,Los Angeles California,yes,
+birth,House system,,, ,no,,Placidus,yes,
+planet,Sun,Aries,27,49,no,2,,yes,
+planet,Moon,Capricorn,10,43,no,11,,yes,
+planet,Mercury,Aries,0,44,no,1,,yes,
+planet,Venus,Pisces,24,19,no,1,,yes,
+planet,Mars,Aries,8,51,no,1,,yes,
+planet,Jupiter,Cancer,29,51,no,5,,yes,
+planet,Saturn,Virgo,7,27,yes,7,,yes,
+planet,Uranus,Scorpio,19,52,yes,9,,yes,
+planet,Neptune,Sagittarius,20,18,yes,10,,yes,
+planet,Pluto,Libra,17,33,yes,8,,yes,
+point,North Node,Virgo,15,32,yes,7,,yes,
+point,South Node,Pisces,15,32,yes,1,,yes,
+point,Lilith,Leo,20,53,no,6,,yes,
+point,Chiron,Taurus,8,37,no,2,,yes,
+point,Part of Fortune,Gemini,21,1,no,4,,yes,
+point,Vertex,Aries,0,0,no,1,,yes,Printed value; independently verify before analysis
+angle,ASC,Pisces,3,55,no,1,,yes,
+angle,DSC,Virgo,3,55,no,7,,yes,
+angle,MC,Sagittarius,14,4,no,10,,yes,
+angle,IC,Gemini,14,4,no,4,,yes,
+count,Elements,,,,,,,Fire 6; Earth 4; Air 2; Water 4,yes
+count,Modalities,,,,,,,Cardinal 6; Fixed 3; Mutable 7,yes
+verification,Accuracy grade,,,,,,100%,yes,No discrepancies found

@@ -1,0 +1,13 @@
+sign,sign_index,element,modality,fire,earth,air,water,cardinal,fixed,mutable
+Aries,1,Fire,Cardinal,1,0,0,0,1,0,0
+Taurus,2,Earth,Fixed,0,1,0,0,0,1,0
+Gemini,3,Air,Mutable,0,0,1,0,0,0,1
+Cancer,4,Water,Cardinal,0,0,0,1,1,0,0
+Leo,5,Fire,Fixed,1,0,0,0,0,1,0
+Virgo,6,Earth,Mutable,0,1,0,0,0,0,1
+Libra,7,Air,Cardinal,0,0,1,0,1,0,0
+Scorpio,8,Water,Fixed,0,0,0,1,0,1,0
+Sagittarius,9,Fire,Mutable,1,0,0,0,0,0,1
+Capricorn,10,Earth,Cardinal,0,1,0,0,1,0,0
+Aquarius,11,Air,Fixed,0,0,1,0,0,1,0
+Pisces,12,Water,Mutable,0,0,0,1,0,0,1

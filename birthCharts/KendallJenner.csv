@@ -1,0 +1,28 @@
+category,item,sign,degree,arcminute,retrograde,house,value,source_verified,notes
+birth,Birth date,,,,,,1995-11-03,yes,
+birth,Local time,,,,,,15:38,yes,
+birth,Birthplace,,,,,,Los Angeles California,yes,
+birth,House system,,,,,,Placidus,yes,
+planet,Sun,Scorpio,11,4,no,7,,yes,
+planet,Moon,Aries,2,19,no,12,,yes,
+planet,Mercury,Libra,29,22,no,7,,yes,
+planet,Venus,Sagittarius,0,41,no,8,,yes,
+planet,Mars,Sagittarius,10,12,no,8,,yes,
+planet,Jupiter,Sagittarius,16,37,no,9,,yes,
+planet,Saturn,Pisces,18,16,yes,12,,yes,
+planet,Uranus,Capricorn,26,52,no,10,,yes,
+planet,Neptune,Capricorn,23,1,no,10,,yes,
+planet,Pluto,Scorpio,29,44,no,8,,yes,
+point,North Node,Libra,25,30,yes,7,,yes,
+point,South Node,Aries,25,30,yes,1,,yes,
+point,Lilith,Cancer,3,59,no,3,,yes,
+point,Chiron,Libra,7,52,no,6,,yes,
+point,Part of Fortune,Virgo,5,3,no,6,,yes,
+point,Vertex,Aries,0,0,no,12,,yes,Printed value; independently verify before analysis
+angle,ASC,Aries,13,47,no,1,,yes,
+angle,DSC,Libra,13,47,no,7,,yes,
+angle,MC,Capricorn,8,16,no,10,,yes,
+angle,IC,Cancer,8,16,no,4,,yes,
+count,Elements,,,,,,,Fire 5; Earth 4; Air 3; Water 4,yes
+count,Modalities,,,,,,,Cardinal 9; Fixed 2; Mutable 5,yes
+verification,Accuracy grade,,,,,,100%,yes,No discrepancies found

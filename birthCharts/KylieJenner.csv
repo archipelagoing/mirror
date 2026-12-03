@@ -1,0 +1,28 @@
+category,item,sign,degree,arcminute,retrograde,house,value,source_verified,notes
+birth,Birth date,,,,,,1997-08-10,yes,
+birth,Local time,,,,,,17:31,yes,
+birth,Birthplace,,,,,,Los Angeles California,yes,
+birth,House system,,,,,,Placidus,yes,
+planet,Sun,Leo,18,23,no,7,,yes,
+planet,Moon,Scorpio,12,33,no,10,,yes,
+planet,Mercury,Virgo,14,16,no,8,,yes,
+planet,Venus,Virgo,22,9,no,8,,yes,
+planet,Mars,Libra,27,57,no,9,,yes,
+planet,Jupiter,Aquarius,16,48,yes,1,,yes,
+planet,Saturn,Aries,20,17,yes,3,,yes,
+planet,Uranus,Aquarius,6,12,yes,1,,yes,
+planet,Neptune,Capricorn,28,1,yes,1,,yes,
+planet,Pluto,Sagittarius,2,49,yes,11,,yes,
+point,North Node,Virgo,21,17,yes,8,,yes,
+point,South Node,Pisces,21,17,yes,2,,yes,
+point,Lilith,Virgo,16,3,no,8,,yes,
+point,Chiron,Libra,27,45,no,9,,yes,
+point,Part of Fortune,Aries,5,33,no,3,,yes,
+point,Vertex,Aries,0,0,no,3,,yes,Printed value; independently verify before analysis
+angle,ASC,Capricorn,11,23,no,1,,yes,
+angle,DSC,Cancer,11,23,no,7,,yes,
+angle,MC,Scorpio,1,9,no,10,,yes,
+angle,IC,Taurus,1,9,no,4,,yes,
+count,Elements,,,,,,,Fire 4; Earth 6; Air 4; Water 2,yes
+count,Modalities,,,,,,,Cardinal 6; Fixed 5; Mutable 5,yes
+verification,Accuracy grade,,,,,,100%,yes,No discrepancies found

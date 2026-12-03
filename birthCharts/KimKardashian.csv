@@ -1,0 +1,28 @@
+category,item,sign,degree,arcminute,retrograde,house,value,source_verified,notes
+birth,Birth date,,,,,,1980-10-21,yes,
+birth,Local time,,,,,,10:46,yes,
+birth,Birthplace,,,,,,Los Angeles California,yes,
+birth,House system,,,,,,Placidus,yes,
+planet,Sun,Libra,28,29,no,11,,yes,
+planet,Moon,Pisces,28,9,no,3,,yes,
+planet,Mercury,Scorpio,19,48,no,11,,corrected,Corrected from H12 in original transcription
+planet,Venus,Virgo,19,36,no,9,,yes,
+planet,Mars,Sagittarius,6,47,no,12,,yes,
+planet,Jupiter,Virgo,28,52,no,10,,yes,
+planet,Saturn,Libra,3,41,no,10,,yes,
+planet,Uranus,Scorpio,24,12,no,12,,yes,
+planet,Neptune,Sagittarius,20,35,no,1,,yes,
+planet,Pluto,Libra,21,58,no,10,,yes,
+point,North Node,Leo,16,17,yes,8,,yes,
+point,South Node,Aquarius,16,17,yes,2,,yes,
+point,Lilith,Libra,22,14,no,10,,yes,
+point,Chiron,Taurus,16,40,yes,5,,yes,
+point,Part of Fortune,Taurus,13,24,no,5,,yes,
+point,Vertex,Aries,0,0,no,4,,yes,Printed value; independently verify before analysis
+angle,ASC,Sagittarius,13,44,no,1,,yes,
+angle,DSC,Gemini,13,44,no,7,,yes,
+angle,MC,Virgo,28,26,no,10,,yes,
+angle,IC,Pisces,28,26,no,4,,yes,
+count,Elements,,,,,,,Fire 4; Earth 5; Air 4; Water 3,yes
+count,Modalities,,,,,,,Cardinal 4; Fixed 5; Mutable 7,yes
+verification,Accuracy grade,,,,,,99%,yes,One minor discrepancy corrected

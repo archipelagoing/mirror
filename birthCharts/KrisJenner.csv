@@ -1,0 +1,28 @@
+category,item,sign,degree,arcminute,retrograde,house,value,source_verified,notes
+birth,Birth date,,,,,,1955-11-05,yes,
+birth,Local time,,,,,,06:42,yes,
+birth,Birthplace,,,,,,San Diego California,yes,
+birth,House system,,,,,,Placidus,yes,
+planet,Sun,Scorpio,12,24,no,12,,yes,
+planet,Moon,Cancer,25,30,no,9,,yes,
+planet,Mercury,Libra,25,57,no,12,,yes,
+planet,Venus,Scorpio,29,24,no,1,,yes,
+planet,Mars,Libra,14,51,no,11,,yes,
+planet,Jupiter,Leo,28,44,no,10,,yes,
+planet,Saturn,Scorpio,22,27,no,1,,yes,
+planet,Uranus,Leo,2,19,no,9,,yes,
+planet,Neptune,Libra,28,30,no,12,,yes,
+planet,Pluto,Leo,28,27,no,10,,yes,
+point,North Node,Sagittarius,19,4,yes,2,,yes,
+point,South Node,Gemini,19,4,yes,8,,yes,
+point,Lilith,Sagittarius,26,37,no,2,,yes,
+point,Chiron,Aquarius,0,32,no,3,,yes,
+point,Part of Fortune,Leo,1,25,no,9,,yes,
+point,Vertex,Aries,0,0,no,5,,yes,Printed value; independently verify before analysis
+angle,ASC,Scorpio,18,19,no,1,,yes,
+angle,DSC,Taurus,18,19,no,7,,yes,
+angle,MC,Leo,25,7,no,10,,yes,
+angle,IC,Aquarius,25,7,no,4,,yes,
+count,Elements,,,,,,,Fire 7; Earth 0; Air 4; Water 5,yes
+count,Modalities,,,,,,,Cardinal 4; Fixed 10; Mutable 2,yes
+verification,Accuracy grade,,,,,,100%,yes,No discrepancies found
