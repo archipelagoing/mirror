@@ -5,15 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>he.mirror</title>
   <style>
-    *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:block;background:#000}input{position:fixed;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:min(72vw,620px);padding:17px 24px;border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(0,0,0,.2);backdrop-filter:blur(12px);color:#fff;text-align:center;outline:none;font:16px system-ui,sans-serif}input::placeholder{color:rgba(255,255,255,.82)}input:focus{background:rgba(0,0,0,.32);border-color:#fff}
+    @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Mono:wght@400;500&display=swap');*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:block;background:#000}input{position:fixed;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:min(72vw,620px);padding:17px 24px;border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(0,0,0,.2);backdrop-filter:blur(12px);color:#fff;text-align:center;outline:none;font:16px system-ui,sans-serif}input::placeholder{color:rgba(255,255,255,.82)}input:focus{background:rgba(0,0,0,.32);border-color:#fff}.controls{position:fixed;z-index:3;left:50%;top:calc(50% + 70px);transform:translateX(-50%)}button{border:1px solid rgba(255,255,255,.78);border-radius:999px;padding:10px 18px;background:rgba(0,0,0,.25);backdrop-filter:blur(12px);color:#fff;font:12px 'DM Mono',monospace;cursor:pointer}.lipstick{position:fixed;z-index:2;top:34px;left:38px;right:38px;color:#b51f2d;font:600 clamp(28px,4vw,64px)/1 Caveat,cursive;text-shadow:0 1px 1px rgba(255,255,255,.35),0 2px 5px rgba(70,0,0,.3);transform:rotate(-3deg);transform-origin:left top;white-space:pre-wrap;word-break:break-word;pointer-events:none}.ring{position:fixed;z-index:4;left:50%;top:50%;width:74px;height:74px;border:3px solid #fff;border-radius:50%;box-shadow:0 0 10px #fff,0 0 28px rgba(255,255,255,.8),inset 0 0 16px rgba(255,255,255,.75);transform:translate(-50%,-50%) scale(.3);opacity:0;pointer-events:none}.ring.fly{animation:ring-up 1.15s cubic-bezier(.2,.8,.2,1) forwards}@keyframes ring-up{0%{top:50%;transform:translate(-50%,-50%) scale(.3);opacity:0}12%{opacity:1}72%{transform:translate(-50%,-50%) scale(1.05);opacity:1}100%{top:4%;transform:translate(-50%,-50%) scale(.7);opacity:0}}
   </style>
 </head>
 <body>
   <video id="camera" autoplay playsinline muted disablePictureInPicture></video>
   <input type="text" placeholder="write something..." aria-label="Write something" />
+  <div class="controls"><button id="write">press to write</button></div>
+  <div class="lipstick" id="lipstick" aria-live="polite"></div><div class="ring" id="ring"></div>
   <script>
-    const video=document.querySelector('#camera');
+    const video=document.querySelector('#camera');const input=document.querySelector('input');const lipstick=document.querySelector('#lipstick');const ring=document.querySelector('#ring');const write=document.querySelector('#write');
     video.disablePictureInPicture=true;
+    write.addEventListener('click',()=>{const text=input.value.trim();if(!text)return;lipstick.textContent=text;ring.classList.remove('fly');void ring.offsetWidth;ring.classList.add('fly');input.value=''});
     async function start(){if(!navigator.mediaDevices?.getUserMedia)return;try{const stream=await navigator.mediaDevices.getUserMedia({video:true,audio:false});video.srcObject=stream;await video.play()}catch(error){console.error('Camera unavailable',error)}}
     start();
   </script>
