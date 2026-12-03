@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mirror Room</title>
+  <meta name="description" content="A little room for seeing yourself clearly." />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
+    :root { --ink:#202225; --muted:#6d7178; --light:#f2eee8; --accent:#b95c38; --glow:#f4d9b0; }
+    *{box-sizing:border-box} html,body{margin:0;min-height:100%;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--light)}
+    body{overflow-x:hidden;transition:background .8s ease}
+    .ambient{position:fixed;inset:-20%;z-index:-2;background:radial-gradient(circle at 58% 42%,rgba(255,234,204,.9),transparent 30%),radial-gradient(circle at 17% 83%,rgba(185,92,56,.16),transparent 24%),linear-gradient(125deg,#ece9e2,#f7f5f1 45%,#e8e4dd);filter:blur(18px);transition:filter .8s,transform 1s}
+    .grain{position:fixed;inset:0;pointer-events:none;opacity:.08;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+    .wrap{min-height:100vh;padding:28px clamp(22px,5vw,76px) 34px;display:flex;flex-direction:column}
+    header{display:flex;justify-content:space-between;align-items:center}.brand{font-weight:700;letter-spacing:-.04em;font-size:18px}.brand span{color:var(--accent)}
+    .top-note{font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.12em;font-size:10px;color:var(--muted)}
+    main{flex:1;display:grid;grid-template-columns:minmax(220px, .72fr) minmax(420px,1.28fr);gap:clamp(30px,8vw,140px);align-items:center;max-width:1280px;width:100%;margin:auto}
+    .intro{max-width:360px}.eyebrow{font-family:'DM Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);margin-bottom:22px}.intro h1{font-size:clamp(44px,6vw,76px);line-height:.98;letter-spacing:-.08em;margin:0 0 26px;font-weight:600}.intro p{font-size:17px;line-height:1.65;color:var(--muted);margin:0 0 30px}.prompt{font-family:'DM Mono',monospace;font-size:12px;color:var(--ink);display:flex;align-items:center;gap:10px}.prompt:before{content:'';width:30px;height:1px;background:var(--accent)}
+    .mirror-shell{position:relative;aspect-ratio:1.03/1;max-height:650px;display:grid;place-items:center}.mirror{width:82%;height:91%;border-radius:48% 48% 42% 42% / 32% 32% 20% 20%;background:linear-gradient(135deg,rgba(255,255,255,.6),rgba(190,204,210,.45) 33%,rgba(245,239,224,.63) 50%,rgba(149,167,177,.38) 74%,rgba(255,255,255,.7));border:10px solid #c8c2b8;box-shadow:inset 10px 12px 30px rgba(255,255,255,.8),inset -15px -20px 40px rgba(81,92,100,.26),0 28px 60px rgba(63,54,47,.18),0 0 0 2px #e1dcd4;position:relative;overflow:hidden;transition:filter .8s,box-shadow .8s}.mirror:before{content:'';position:absolute;inset:-30%;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.42) 48%,transparent 58%);transform:rotate(-8deg);animation:shine 7s ease-in-out infinite}.mirror:after{content:'you are here';position:absolute;bottom:13%;left:0;right:0;text-align:center;font-family:'DM Mono',monospace;font-size:10px;color:rgba(39,47,50,.42);letter-spacing:.14em;text-transform:uppercase}.reflection{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:rgba(36,43,46,.42);mix-blend-mode:multiply}.reflection .orb{width:32%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.72),rgba(121,140,145,.12) 30%,rgba(93,110,115,.2));filter:blur(1px);margin-bottom:16px}.reflection small{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.frame-shadow{position:absolute;width:78%;height:14%;bottom:2%;background:rgba(60,47,38,.16);filter:blur(22px);border-radius:50%;z-index:-1}
+    footer{display:flex;justify-content:space-between;align-items:end;color:var(--muted);font-size:12px}.controls{display:flex;gap:8px}.controls button{border:1px solid rgba(32,34,37,.16);background:rgba(255,255,255,.28);border-radius:999px;padding:9px 13px;font:inherit;color:inherit;cursor:pointer;transition:.2s}.controls button:hover,.controls button.active{background:var(--ink);color:white;border-color:var(--ink)}
+    @keyframes shine{0%,35%{transform:translateX(-25%) rotate(-8deg)}70%,100%{transform:translateX(25%) rotate(-8deg)}}
+    @media(max-width:800px){main{grid-template-columns:1fr;gap:10px;padding:55px 0 30px}.intro{max-width:490px}.intro h1{font-size:56px}.mirror-shell{width:min(100%,530px);margin:0 auto}.top-note{display:none}footer{gap:16px;align-items:center}.footer-copy{max-width:180px}}
+  </style>
+</head>
+<body>
+  <div class="ambient"></div><div class="grain"></div>
+  <div class="wrap">
+    <header><div class="brand">the<span>.</span>mirror</div><div class="top-note">a quiet corner of the internet</div></header>
+    <main>
+      <section class="intro"><div class="eyebrow">Room 01 / Reflection</div><h1 id="greeting">Good morning.</h1><p>Take a second. Let the noise fall away. There is nothing to fix in this moment — only something to notice.</p><div class="prompt">look a little closer</div></section>
+      <section class="mirror-shell" aria-label="Decorative mirror"><div class="frame-shadow"></div><div class="mirror"><div class="reflection"><div class="orb"></div><small id="mirror-line">clear enough to begin</small></div></div></section>
+    </main>
+    <footer><div class="footer-copy">The light changes everything.<br>Choose the one that feels like you.</div><div class="controls" aria-label="Ambient light controls"><button class="active" data-tone="day">daylight</button><button data-tone="dusk">dusk</button><button data-tone="night">night</button></div><div>© 2026</div></footer>
+  </div>
+  <script>
+    const hour=new Date().getHours(); const greeting=hour<12?'Good morning.':hour<18?'Good afternoon.':'Good evening.'; document.querySelector('#greeting').textContent=greeting;
+    const lines={day:'clear enough to begin',dusk:'softly, you arrive',night:'nothing to perform'}; const tones={day:['#f2eee8','#f4d9b0'],dusk:['#e8dedb','#d9a19c'],night:['#d8dde6','#aebbd9']};
+    document.querySelectorAll('[data-tone]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-tone]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const tone=btn.dataset.tone;document.documentElement.style.setProperty('--light',tones[tone][0]);document.documentElement.style.setProperty('--glow',tones[tone][1]);document.querySelector('#mirror-line').textContent=lines[tone];document.querySelector('.ambient').style.transform=tone==='night'?'scale(1.05)':'scale(1)';document.querySelector('.mirror').style.filter=tone==='night'?'saturate(.7) brightness(.84)':tone==='dusk'?'sepia(.12) saturate(1.1)':'none'}));
+  </script>
+</body>
+</html>
