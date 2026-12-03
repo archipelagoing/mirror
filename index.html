@@ -20,13 +20,13 @@
   </style>
 </head>
 <body>
-  <div class="mirror"><video id="camera" autoplay playsinline muted></video><div class="offline" id="offline">camera access needed</div></div>
+  <div class="mirror"><video id="camera" autoplay playsinline muted disablePictureInPicture></video><div class="offline" id="offline">camera access needed</div></div>
   <div class="writing" id="writing" aria-live="polite"></div>
   <div class="frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
   <div class="input-wrap"><input id="lipstick-input" type="text" autocomplete="off" placeholder="write something..." aria-label="Write something" /></div>
   <button class="camera-button" id="camera-button">turn on camera</button>
   <script>
-    const input=document.querySelector('#lipstick-input'),writing=document.querySelector('#writing'),video=document.querySelector('#camera'),offline=document.querySelector('#offline'),cameraButton=document.querySelector('#camera-button');input.addEventListener('input',()=>{writing.textContent=input.value});
+    const input=document.querySelector('#lipstick-input'),writing=document.querySelector('#writing'),video=document.querySelector('#camera'),offline=document.querySelector('#offline'),cameraButton=document.querySelector('#camera-button');video.disablePictureInPicture=true;video.controls=false;input.addEventListener('input',()=>{writing.textContent=input.value});
     async function startCamera(){if(!navigator.mediaDevices?.getUserMedia){offline.hidden=false;return}try{let stream;try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080}},audio:false})}catch(firstError){stream=await navigator.mediaDevices.getUserMedia({video:true,audio:false})}video.srcObject=stream;await video.play();offline.hidden=true;cameraButton.hidden=true}catch(e){offline.hidden=false;cameraButton.hidden=false}}
     cameraButton.addEventListener('click',startCamera);if(location.protocol==='https:'&&navigator.mediaDevices?.getUserMedia)startCamera();
   </script>
