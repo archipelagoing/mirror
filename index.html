@@ -27,7 +27,8 @@
   <button class="camera-button" id="camera-button">turn on camera</button>
   <script>
     const input=document.querySelector('#lipstick-input'),writing=document.querySelector('#writing'),video=document.querySelector('#camera'),offline=document.querySelector('#offline'),cameraButton=document.querySelector('#camera-button');video.disablePictureInPicture=true;video.controls=false;input.addEventListener('input',()=>{writing.textContent=input.value});
-    async function startCamera(){if(!navigator.mediaDevices?.getUserMedia){offline.hidden=false;return}try{let stream;try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080}},audio:false})}catch(firstError){stream=await navigator.mediaDevices.getUserMedia({video:true,audio:false})}video.srcObject=stream;await video.play();offline.hidden=true;cameraButton.hidden=true}catch(e){offline.hidden=false;cameraButton.hidden=false}}
+    video.addEventListener('loadeddata',()=>{if(video.videoWidth>0&&video.videoHeight>0){offline.hidden=true;cameraButton.hidden=true}});
+    async function startCamera(){cameraButton.hidden=false;if(!navigator.mediaDevices?.getUserMedia){offline.hidden=false;return}try{let stream;try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080}},audio:false})}catch(firstError){stream=await navigator.mediaDevices.getUserMedia({video:true,audio:false})}video.srcObject=stream;await video.play();if(!video.videoWidth)offline.hidden=false}catch(e){offline.hidden=false;cameraButton.hidden=false}}
     cameraButton.addEventListener('click',startCamera);if(location.protocol==='https:'&&navigator.mediaDevices?.getUserMedia)startCamera();
   </script>
 </body>
